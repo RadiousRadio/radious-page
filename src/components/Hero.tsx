@@ -2,7 +2,7 @@ import { onMount } from "solid-js";
 import { Reveal } from "./Reveal";
 import { DemoPlayer, MUSIC_CREDIT } from "./DemoPlayer";
 import { captureSource, enhanceAppLinks } from "~/lib/track";
-import { EarlyAccessLink, JoinDiscordLink } from "./Ctas";
+import { EarlyAccessLink, DiscordLink } from "./Ctas";
 
 /**
  * HEADLINE RATIONALE — read before changing the H1.
@@ -93,7 +93,7 @@ export function Hero() {
           <Reveal delay={0.28}>
             <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
               <EarlyAccessLink class="cta px-7 py-3.5 text-base" event="waitlist-hero" />
-              <JoinDiscordLink class="cta-ghost px-6 py-3.5 text-base" event="discord-hero" />
+              <DiscordLink class="cta-ghost px-6 py-3.5 text-base" event="discord-hero" />
             </div>
             {/* Say what each button DOES. Two CTAs side by side with no
                 explanation is the fastest way to make a visitor choose

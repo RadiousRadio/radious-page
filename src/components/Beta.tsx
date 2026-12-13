@@ -1,7 +1,7 @@
 import { For } from "solid-js";
 import { Check } from "./icons";
 import { Reveal } from "./Reveal";
-import { EarlyAccessLink, JoinDiscordLink } from "./Ctas";
+import { EarlyAccessLink, DiscordLink } from "./Ctas";
 import { SUPPORT_EMAIL } from "~/lib/site";
 
 /**
@@ -107,7 +107,7 @@ export function Beta() {
                   higher-commitment door is the right default — this is
                   the one place on the page where self-selection has
                   already happened. */}
-              <JoinDiscordLink class="cta px-7 py-3.5 text-base" event="discord-beta" />
+              <DiscordLink class="cta px-7 py-3.5 text-base" event="discord-beta" />
               <EarlyAccessLink class="cta-ghost px-6 py-3.5 text-base" event="waitlist-beta">
                 Or just get early access
               </EarlyAccessLink>

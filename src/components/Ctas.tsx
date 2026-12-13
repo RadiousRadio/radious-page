@@ -1,5 +1,4 @@
 import type { JSX } from "solid-js";
-import { DiscordLogo } from "./icons";
 import { DISCORD, EARLY_ACCESS_URL } from "~/lib/site";
 import { appUrl } from "~/lib/track";
 
@@ -16,10 +15,9 @@ import { appUrl } from "~/lib/track";
  * CTA that lands somewhere other than where it said loses the visitor at
  * the exact moment they had decided to act.
  *
- * WHY "JOIN" + THE DISCORD MARK. The beta lives in the Discord; showing
- * the logo says where the button goes before it is pressed, so the word
- * "beta" no longer has to carry it. The accessible name still says it in
- * full, because a screen reader cannot read a logo.
+ * WHY JUST "DISCORD". The beta lives in the Discord, so naming the place
+ * says where the button goes before it is pressed. The accessible name
+ * spells out what happens there for screen readers.
  *
  * The umami event names keep their old `waitlist-*` / `discord-*`
  * spellings on purpose: renaming them would split every funnel in the
@@ -44,8 +42,8 @@ export function EarlyAccessLink(props: CtaProps): JSX.Element {
   );
 }
 
-/** "Join" followed by the Discord mark: the founding-beta button. */
-export function JoinDiscordLink(props: CtaProps): JSX.Element {
+/** The founding-beta button: plain "Discord". */
+export function DiscordLink(props: CtaProps): JSX.Element {
   return (
     <a
       href={DISCORD}
@@ -55,8 +53,7 @@ export function JoinDiscordLink(props: CtaProps): JSX.Element {
       aria-label="Join the beta on Discord"
       title="Join the beta on Discord"
     >
-      {props.children ?? "Join"}
-      <DiscordLogo size={22} class="h-[1.15em] w-auto shrink-0" />
+      {props.children ?? "Discord"}
     </a>
   );
 }

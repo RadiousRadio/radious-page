@@ -1,4 +1,4 @@
-import { EarlyAccessLink, JoinDiscordLink } from "./Ctas";
+import { EarlyAccessLink, DiscordLink } from "./Ctas";
 
 export function Nav() {
   return (
@@ -24,7 +24,7 @@ export function Nav() {
                 that keeps people: a returning listener signs in from the
                 app, but a curious stranger who is not ready to make an
                 account will still join a room. */}
-            <JoinDiscordLink
+            <DiscordLink
               class="cta-ghost hidden sm:inline-flex px-3.5 sm:px-4 py-2 text-sm"
               event="discord-nav"
             />

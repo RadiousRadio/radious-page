@@ -1,5 +1,5 @@
 import { Reveal } from "./Reveal";
-import { EarlyAccessLink, JoinDiscordLink } from "./Ctas";
+import { EarlyAccessLink, DiscordLink } from "./Ctas";
 
 export function Closer() {
   return (
@@ -38,7 +38,7 @@ export function Closer() {
         <Reveal delay={0.16}>
           <div class="mt-9 flex flex-wrap items-center justify-center gap-3">
             <EarlyAccessLink class="cta px-8 py-4 text-base" event="waitlist-closer" />
-            <JoinDiscordLink class="cta-ghost px-6 py-4 text-base" event="discord-closer" />
+            <DiscordLink class="cta-ghost px-6 py-4 text-base" event="discord-closer" />
           </div>
           {/* The old line here promised "3 shows and 1 on-air message,
               free" — a cap that is not enforced anywhere in the API, and
