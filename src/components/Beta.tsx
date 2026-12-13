@@ -1,8 +1,8 @@
 import { For } from "solid-js";
 import { Check } from "./icons";
 import { Reveal } from "./Reveal";
-import { DISCORD, SUPPORT_EMAIL, WAITLIST_URL } from "~/lib/site";
-import { appUrl, APP } from "~/lib/track";
+import { EarlyAccessLink, JoinDiscordLink } from "./Ctas";
+import { SUPPORT_EMAIL } from "~/lib/site";
 
 /**
  * The founding-beta section: the page's actual conversion goal right now.
@@ -55,7 +55,7 @@ export function Beta() {
             Radious is finished enough to live with and rough enough to
             still be shaped. So the next handful of listeners are not
             customers — they are the room where it gets decided.
-            Everyone else is welcome on the waitlist, wherever you are;
+            Everyone else can get early access, wherever you are;
             we open up as fast as we can keep up.
           </p>
         </Reveal>
@@ -107,21 +107,10 @@ export function Beta() {
                   higher-commitment door is the right default — this is
                   the one place on the page where self-selection has
                   already happened. */}
-              <a
-                href={DISCORD}
-                rel="noopener"
-                class="cta px-7 py-3.5 text-base"
-                data-umami-event="discord-beta"
-              >
-                Join the beta
-              </a>
-              <a
-                href={appUrl(WAITLIST_URL)}
-                class="cta-ghost px-6 py-3.5 text-base"
-                data-umami-event="waitlist-beta"
-              >
-                Just join the waitlist
-              </a>
+              <JoinDiscordLink class="cta px-7 py-3.5 text-base" event="discord-beta" />
+              <EarlyAccessLink class="cta-ghost px-6 py-3.5 text-base" event="waitlist-beta">
+                Or just get early access
+              </EarlyAccessLink>
             </div>
             <p class="text-[13px] text-text-3">
               Any other question?{" "}

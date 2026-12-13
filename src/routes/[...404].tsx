@@ -1,8 +1,8 @@
 import { Meta, Title } from "@solidjs/meta";
 import { Nav } from "~/components/Nav";
 import { Footer } from "~/components/Footer";
-import { DISCORD, WAITLIST_URL } from "~/lib/site";
-import { appUrl } from "~/lib/track";
+import { EarlyAccessLink } from "~/components/Ctas";
+import { DISCORD } from "~/lib/site";
 
 /**
  * 404.
@@ -46,13 +46,7 @@ export default function NotFound() {
           <a href="/" class="cta px-7 py-3.5 text-base">
             Back to the station
           </a>
-          <a
-            href={appUrl(WAITLIST_URL)}
-            class="cta-ghost px-6 py-3.5 text-base"
-            data-umami-event="waitlist-404"
-          >
-            Join the waitlist
-          </a>
+          <EarlyAccessLink class="cta-ghost px-6 py-3.5 text-base" event="waitlist-404" />
         </div>
         <p class="mt-6 text-[13px] text-text-3">
           Or find us in the{" "}

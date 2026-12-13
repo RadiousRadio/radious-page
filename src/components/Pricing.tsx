@@ -1,8 +1,7 @@
 import { For, Show } from "solid-js";
 import { Check } from "./icons";
 import { Reveal } from "./Reveal";
-import { WAITLIST_URL } from "~/lib/site";
-import { appUrl, APP } from "~/lib/track";
+import { EarlyAccessLink } from "./Ctas";
 
 /**
  * PRICING DURING A BETA — why this section changed but did not vanish.
@@ -213,13 +212,10 @@ export function Pricing() {
                       own — the last point was reading like part of the
                       button. Matches the app's plan cards. */}
                   <div class="mt-auto pt-10">
-                    <a
-                      href={appUrl(WAITLIST_URL)}
-                      data-umami-event={`waitlist-pricing-${t.name.toLowerCase()}`}
+                    <EarlyAccessLink
+                      event={`waitlist-pricing-${t.name.toLowerCase()}`}
                       class={`${t.highlight ? "cta" : "cta-ghost"} w-full justify-center px-5 py-3 text-sm`}
-                    >
-                      Join the waitlist
-                    </a>
+                    />
                   </div>
                 </div>
               </Reveal>
@@ -254,13 +250,10 @@ export function Pricing() {
               </For>
             </ul>
             <div class="lg:w-52 lg:shrink-0">
-              <a
-                href={appUrl(WAITLIST_URL)}
-                data-umami-event="waitlist-pricing-free"
+              <EarlyAccessLink
+                event="waitlist-pricing-free"
                 class="cta-ghost w-full justify-center px-5 py-3 text-sm"
-              >
-                Join the waitlist
-              </a>
+              />
             </div>
           </div>
         </Reveal>

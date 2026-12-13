@@ -10,7 +10,9 @@
 export const APP = "https://app.radious.ai";
 
 /**
- * Where "Join the waitlist" goes.
+ * Where "Get early access" goes (see components/Ctas.tsx for the wording).
+ * The path stays /waitlist: it is radious-web's route and it is already
+ * in posts and bios, so only the button's label changed, not the URL.
  *
  * radious-web's own page — Radious's headline, reasons, Discord link and
  * its own email form, rather than Clerk's Account Portal on
@@ -27,7 +29,7 @@ export const APP = "https://app.radious.ai";
  * the waitlist is on app.radious.ai, so there is one origin change on the
  * way in rather than two.
  */
-export const WAITLIST_URL = `${APP}/waitlist`;
+export const EARLY_ACCESS_URL = `${APP}/waitlist`;
 
 /**
  * The Discord invite.

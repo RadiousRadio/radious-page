@@ -53,8 +53,8 @@ const QA = [
     a: "31 languages, from English to Japanese, Arabic, Estonian and Hindi. Your hosts speak the language you pick and select news in it.",
   },
   {
-    q: "What is the difference between the waitlist and the beta?",
-    a: `The waitlist is open to anyone, anywhere: leave an email and we let you in as fast as we can keep up. The beta is a limited number of seats we pick by hand from the Discord, because those listeners get everything free and a direct line to the person building it, and in return they are asked for real commitment. Join the waitlist if you are curious. Join the Discord if you want a seat.`,
+    q: "What is the difference between early access and the beta?",
+    a: `Early access is open to anyone, anywhere: leave an email and we let you in as fast as we can keep up. The beta is a limited number of seats we pick by hand from the Discord, because those listeners get everything free and a direct line to the person building it, and in return they are asked for real commitment. Get early access if you are curious. Join the Discord if you want a seat.`,
   },
   {
     q: "What does the beta actually involve?",

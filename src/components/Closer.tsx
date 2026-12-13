@@ -1,6 +1,5 @@
 import { Reveal } from "./Reveal";
-import { DISCORD, WAITLIST_URL } from "~/lib/site";
-import { appUrl, APP } from "~/lib/track";
+import { EarlyAccessLink, JoinDiscordLink } from "./Ctas";
 
 export function Closer() {
   return (
@@ -38,21 +37,8 @@ export function Closer() {
         </Reveal>
         <Reveal delay={0.16}>
           <div class="mt-9 flex flex-wrap items-center justify-center gap-3">
-            <a
-              href={appUrl(WAITLIST_URL)}
-              class="cta px-8 py-4 text-base"
-              data-umami-event="waitlist-closer"
-            >
-              Join the waitlist
-            </a>
-            <a
-              href={DISCORD}
-              rel="noopener"
-              class="cta-ghost px-6 py-4 text-base"
-              data-umami-event="discord-closer"
-            >
-              Join the beta
-            </a>
+            <EarlyAccessLink class="cta px-8 py-4 text-base" event="waitlist-closer" />
+            <JoinDiscordLink class="cta-ghost px-6 py-4 text-base" event="discord-closer" />
           </div>
           {/* The old line here promised "3 shows and 1 on-air message,
               free" — a cap that is not enforced anywhere in the API, and
@@ -60,7 +46,7 @@ export function Closer() {
               stops". During the beta the honest and better-converting
               statement is simply that it is free. */}
           <p class="mt-4 text-sm text-text-3">
-            Waitlist is open to everyone. Limited beta seats, picked by hand. No card either way.
+            Early access is open to everyone. Limited beta seats, picked by hand. No card either way.
           </p>
         </Reveal>
       </div>

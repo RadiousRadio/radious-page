@@ -47,7 +47,7 @@ an open waitlist.
 - [Terms & Conditions](https://radious.ai/terms)
 - [Privacy Policy](https://radious.ai/privacy)
 - [Web app](https://app.radious.ai)
-- [Waitlist](https://app.radious.ai/waitlist): open to anyone, anywhere.
+- [Early access](https://app.radious.ai/waitlist): the waitlist, open to anyone, anywhere.
 - [Discord](https://discord.gg/fEwfq32X9h): where founding beta seats are handed out.
 - [Facebook](https://www.facebook.com/radiousradio)
 
