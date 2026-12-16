@@ -10,26 +10,17 @@
 export const APP = "https://app.radious.ai";
 
 /**
- * Where "Get early access" goes (see components/Ctas.tsx for the wording).
- * The path stays /waitlist: it is radious-web's route and it is already
- * in posts and bios, so only the button's label changed, not the URL.
+ * Where "Try free" goes: sign-up, on the app's own origin.
  *
- * radious-web's own page — Radious's headline, reasons, Discord link and
- * its own email form, rather than Clerk's Account Portal on
- * accounts.radious.ai. This was the switch the previous note here asked
- * for, and it is the whole point: while the product is gated this page is
- * the last thing most visitors ever see, and a generic auth card on a
- * *.accounts subdomain spends the only impression they get.
+ * radious-web's /sign-up and not Clerk's hosted page on
+ * accounts.radious.ai: the app reads the visitor's ?src= tag when this
+ * page loads, and on the hosted page that code never runs.
  *
- * The list itself is unchanged — the form posts to Clerk, so entries land
- * in the same dashboard invitations are sent from.
- *
- * Goes through appUrl() at every call site, same as APP, so the visitor's
- * ?src= attribution survives the hop. That now works better than it did:
- * the waitlist is on app.radious.ai, so there is one origin change on the
- * way in rather than two.
+ * Goes through appUrl() at every call site, same as APP, so the tag
+ * survives the hop. The old /waitlist links in posts and bios open the
+ * same sign-up form.
  */
-export const EARLY_ACCESS_URL = `${APP}/waitlist`;
+export const SIGN_UP_URL = `${APP}/sign-up`;
 
 /**
  * The Discord invite.

@@ -1,4 +1,4 @@
-import { EarlyAccessLink, DiscordLink } from "./Ctas";
+import { DiscordLink, TryFreeLink } from "./Ctas";
 
 export function Nav() {
   return (
@@ -28,12 +28,10 @@ export function Nav() {
               class="cta-ghost hidden sm:inline-flex px-3.5 sm:px-4 py-2 text-sm"
               event="discord-nav"
             />
-            <EarlyAccessLink
+            <TryFreeLink
               class="cta whitespace-nowrap px-3.5 sm:px-4 py-2 text-sm"
-              event="waitlist-nav"
-            >
-              Early access
-            </EarlyAccessLink>
+              event="signup-nav"
+            />
           </div>
         </nav>
       </div>

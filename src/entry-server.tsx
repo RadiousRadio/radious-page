@@ -73,9 +73,9 @@ export default createHandler(() => (
             its job, not a broken install.
 
             Outbound clicks are tagged with data-umami-event on the CTAs
-            themselves (waitlist-hero, discord-beta, and so on). And
+            themselves (signup-hero, discord-beta, and so on). And
             page views are only half the story: the conversion happens
-            on app.radious.ai/waitlist, still a different origin from
+            on app.radious.ai/sign-up, still a different origin from
             this site. src/lib/track.ts carries the campaign tag across
             that boundary so the app can stamp it on the user row. THAT
             is the number worth reading.

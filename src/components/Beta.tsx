@@ -1,7 +1,7 @@
 import { For } from "solid-js";
 import { Check } from "./icons";
 import { Reveal } from "./Reveal";
-import { EarlyAccessLink, DiscordLink } from "./Ctas";
+import { DiscordLink, TryFreeLink } from "./Ctas";
 import { SUPPORT_EMAIL } from "~/lib/site";
 
 /**
@@ -25,7 +25,7 @@ import { SUPPORT_EMAIL } from "~/lib/site";
 
 const GET = [
   "Every paid feature, free, for the whole beta",
-  "Founder pricing when we open: your rate never rises",
+  "Founder pricing after the beta: your rate never rises",
   "A private Discord with the people building it",
 ];
 
@@ -55,8 +55,8 @@ export function Beta() {
             Radious is finished enough to live with and rough enough to
             still be shaped. So the next handful of listeners are not
             customers — they are the room where it gets decided.
-            Everyone else can get early access, wherever you are;
-            we open up as fast as we can keep up.
+            Everyone else can sign up today, wherever you are, and
+            start on the Free plan.
           </p>
         </Reveal>
 
@@ -108,9 +108,9 @@ export function Beta() {
                   the one place on the page where self-selection has
                   already happened. */}
               <DiscordLink class="cta px-7 py-3.5 text-base" event="discord-beta" />
-              <EarlyAccessLink class="cta-ghost px-6 py-3.5 text-base" event="waitlist-beta">
-                Or just get early access
-              </EarlyAccessLink>
+              <TryFreeLink class="cta-ghost px-6 py-3.5 text-base" event="signup-beta">
+                Or just try it free
+              </TryFreeLink>
             </div>
             <p class="text-[13px] text-text-3">
               Any other question?{" "}

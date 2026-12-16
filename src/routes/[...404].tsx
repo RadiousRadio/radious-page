@@ -1,7 +1,7 @@
 import { Meta, Title } from "@solidjs/meta";
 import { Nav } from "~/components/Nav";
 import { Footer } from "~/components/Footer";
-import { EarlyAccessLink } from "~/components/Ctas";
+import { TryFreeLink } from "~/components/Ctas";
 import { DISCORD } from "~/lib/site";
 
 /**
@@ -46,7 +46,7 @@ export default function NotFound() {
           <a href="/" class="cta px-7 py-3.5 text-base">
             Back to the station
           </a>
-          <EarlyAccessLink class="cta-ghost px-6 py-3.5 text-base" event="waitlist-404" />
+          <TryFreeLink class="cta-ghost px-6 py-3.5 text-base" event="signup-404" />
         </div>
         <p class="mt-6 text-[13px] text-text-3">
           Or find us in the{" "}

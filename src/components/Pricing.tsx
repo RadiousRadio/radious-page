@@ -1,7 +1,7 @@
 import { For, Show } from "solid-js";
 import { Check } from "./icons";
 import { Reveal } from "./Reveal";
-import { EarlyAccessLink } from "./Ctas";
+import { TryFreeLink } from "./Ctas";
 
 /**
  * PRICING DURING A BETA — why this section changed but did not vanish.
@@ -10,8 +10,7 @@ import { EarlyAccessLink } from "./Ctas";
  * what a thing will cost assumes the worst, and the trade press and
  * investors both look for it. What was wrong was the ORDER OF THE ASK.
  * The page now recruits into the founding beta first (see Beta.tsx) and
- * shows prices underneath as *what this becomes*, which converts the
- * price table from a checkout into a credibility signal.
+ * shows prices underneath, so the first ask is never a price table.
  *
  * TWO SUBSTANTIVE CHANGES BEYOND FRAMING:
  *
@@ -150,12 +149,12 @@ export function Pricing() {
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <Reveal class="mx-auto max-w-2xl text-center">
           <h2 class="text-4xl sm:text-5xl font-bold tracking-tighter">
-            What it costs later.
+            What it costs.
           </h2>
           <p class="mt-4 text-lg text-text-2 leading-relaxed">
-            Nothing during the founding beta. These are the estimated plans for when
-            we open the doors &mdash; and the founding beta keep whichever one
-            they want at this price, permanently.
+            Nothing to start: Free needs no card. The plans add a station with
+            hosts of your own. Founding-beta seats get every paid feature free
+            for the whole beta, and keep this price permanently.
           </p>
         </Reveal>
 
@@ -212,10 +211,12 @@ export function Pricing() {
                       own — the last point was reading like part of the
                       button. Matches the app's plan cards. */}
                   <div class="mt-auto pt-10">
-                    <EarlyAccessLink
-                      event={`waitlist-pricing-${t.name.toLowerCase()}`}
+                    <TryFreeLink
+                      event={`signup-pricing-${t.name.toLowerCase()}`}
                       class={`${t.highlight ? "cta" : "cta-ghost"} w-full justify-center px-5 py-3 text-sm`}
-                    />
+                    >
+                      Get started
+                    </TryFreeLink>
                   </div>
                 </div>
               </Reveal>
@@ -250,8 +251,8 @@ export function Pricing() {
               </For>
             </ul>
             <div class="lg:w-52 lg:shrink-0">
-              <EarlyAccessLink
-                event="waitlist-pricing-free"
+              <TryFreeLink
+                event="signup-pricing-free"
                 class="cta-ghost w-full justify-center px-5 py-3 text-sm"
               />
             </div>
