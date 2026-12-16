@@ -1,8 +1,8 @@
 import { onMount } from "solid-js";
 import { Reveal } from "./Reveal";
 import { DemoPlayer, MUSIC_CREDIT } from "./DemoPlayer";
-import { appUrl, APP, captureSource, enhanceAppLinks } from "~/lib/track";
-import { DISCORD, WAITLIST_URL } from "~/lib/site";
+import { captureSource, enhanceAppLinks } from "~/lib/track";
+import { DiscordLink, TryFreeLink } from "./Ctas";
 
 /**
  * HEADLINE RATIONALE — read before changing the H1.
@@ -66,7 +66,7 @@ export function Hero() {
             >
               <span class="pulse-live size-1.5 rounded-full bg-live" aria-hidden="true" />
               <span class="font-semibold tracking-wide text-text">NOW IN BETA</span>
-              <span aria-hidden="true">·</span> free while we build it with you
+              <span aria-hidden="true">·</span> free to start
             </a>
           </Reveal>
           <Reveal delay={0.08}>
@@ -92,30 +92,17 @@ export function Hero() {
           </Reveal>
           <Reveal delay={0.28}>
             <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
-              <a
-                href={appUrl(WAITLIST_URL)}
-                class="cta px-7 py-3.5 text-base"
-                data-umami-event="waitlist-hero"
-              >
-                Join the waitlist
-              </a>
-              <a
-                href={DISCORD}
-                rel="noopener"
-                class="cta-ghost px-6 py-3.5 text-base"
-                data-umami-event="discord-hero"
-              >
-                Join the beta
-              </a>
+              <TryFreeLink class="cta px-7 py-3.5 text-base" event="signup-hero" />
+              <DiscordLink class="cta-ghost px-6 py-3.5 text-base" event="discord-hero" />
             </div>
             {/* Say what each button DOES. Two CTAs side by side with no
                 explanation is the fastest way to make a visitor choose
                 neither — and here they genuinely lead to different
                 places, so the ambiguity is real rather than cosmetic. */}
             <p class="mx-auto mt-4 max-w-[44ch] text-[13px] leading-relaxed text-text-3">
-              The waitlist is open to everyone, everywhere &mdash; no card,
-              just an email. The beta is a limited number of seats we are
-              picking by hand, out of the Discord.
+              Free is music, world news and a talk show, no card needed.
+              For hosts of your own, pick a plan &mdash; or ask for one of
+              the free founding-beta seats in the Discord.
             </p>
           </Reveal>
         </div>

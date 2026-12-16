@@ -53,12 +53,12 @@ const QA = [
     a: "31 languages, from English to Japanese, Arabic, Estonian and Hindi. Your hosts speak the language you pick and select news in it.",
   },
   {
-    q: "What is the difference between the waitlist and the beta?",
-    a: `The waitlist is open to anyone, anywhere: leave an email and we let you in as fast as we can keep up. The beta is a limited number of seats we pick by hand from the Discord, because those listeners get everything free and a direct line to the person building it, and in return they are asked for real commitment. Join the waitlist if you are curious. Join the Discord if you want a seat.`,
+    q: "What is the difference between signing up and the founding beta?",
+    a: `Anyone, anywhere can sign up and start on the Free plan, with no card: music, a world-news bulletin and a talk show with a new edition every four hours. Hosts of your own come with the paid plans. The founding beta is a limited number of seats we pick by hand from the Discord, because those listeners get every paid feature free and a direct line to the person building it, and in return they are asked for real commitment. Sign up if you are curious. Join the Discord if you want a seat.`,
   },
   {
     q: "What does the beta actually involve?",
-    a: `We are taking a limited number of listeners. Everything is free for you during the beta, with no card. In return we ask you to listen on about three mornings a week for four weeks, spend twenty minutes on a call near the end, and say what broke in the Discord while it is still annoying you. You keep founder pricing afterwards.`,
+    a: `We are taking a limited number of listeners. Every paid feature is free for you during the beta, with no card. In return we ask you to listen on about three mornings a week for four weeks, spend twenty minutes on a call near the end, and say what broke in the Discord while it is still annoying you. You keep founder pricing afterwards.`,
   },
   {
     q: "When is the iOS app coming?",
@@ -66,7 +66,7 @@ const QA = [
   },
   {
     q: "How do I cancel?",
-    a: "In the app, anytime. During the beta there is nothing to cancel. Once plans start, your subscription runs to the end of the period, and deleting your account removes your hosts, feeds and history.",
+    a: "In the app, anytime. The Free plan and founding-beta seats have nothing to cancel. A paid subscription runs to the end of the period, and deleting your account removes your hosts, feeds and history.",
   },
 ];
 

@@ -99,8 +99,8 @@ export function enhanceAppLinks(): void {
   if (typeof document === "undefined") return;
   const src = stored();
   if (!src) return;
-  // Both hosts, not just the app. The waitlist now lives on
-  // app.radious.ai so that is where the majority of clicks land, but
+  // Both hosts, not just the app. Sign-up lives on app.radious.ai, so
+  // that is where the majority of clicks land, but
   // accounts.radious.ai stays in the selector: sign-in can still route
   // there, and an untagged signup is a signup you cannot attribute to
   // the post that produced it — which is the entire question this file

@@ -8,9 +8,9 @@
 > the next 48 hours, and short explainers on topics they pick.
 
 Radious is made in Tallinn, Estonia by a solo founder. It runs on the
-web at app.radious.ai; a native iOS app is in development. As of August
-2026 it is in a free founding beta with a limited number of seats, and
-an open waitlist.
+web at app.radious.ai; a native iOS app is in development. Sign-up
+is open to anyone and starts on a Free plan. A founding beta with a
+limited number of seats gets every paid feature free.
 
 ## What makes it different from other AI audio products
 
@@ -39,7 +39,10 @@ an open waitlist.
 - Music comes from royalty-free third-party catalogues, or the
   listener's own local files. It is not a licensed commercial catalogue
   and does not include chart music.
-- Access is currently gated: new listeners join a waitlist.
+- The Free plan has no hosts of the listener's own: it is music plus a
+  world-news bulletin and a talk show, in English, with a new edition
+  every four hours. Hosts, on-air messages and calls need a paid plan or
+  a founding-beta seat.
 
 ## Pages
 
@@ -47,7 +50,7 @@ an open waitlist.
 - [Terms & Conditions](https://radious.ai/terms)
 - [Privacy Policy](https://radious.ai/privacy)
 - [Web app](https://app.radious.ai)
-- [Waitlist](https://app.radious.ai/waitlist): open to anyone, anywhere.
+- [Sign up](https://app.radious.ai/sign-up): open to anyone, anywhere; no card.
 - [Discord](https://discord.gg/fEwfq32X9h): where founding beta seats are handed out.
 - [Facebook](https://www.facebook.com/radiousradio)
 

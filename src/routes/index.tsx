@@ -33,9 +33,9 @@ const SITE = "https://radious.ai";
  * for a phrase your dead competitors owned is not a win.
  */
 const DESCRIPTION =
-  "Your own radio station, with hosts you hire and name. They read your news, your calendar and your weather between your songs — and when you call into the studio, they answer you live on air. 31 languages. Free during the founding beta.";
+  "Your own radio station, with hosts you hire and name. They read your news, your calendar and your weather between your songs — and when you call into the studio, they answer you live on air. 31 languages. Free to start.";
 const OG_DESCRIPTION =
-  "Hire your hosts. Feed them your news and music. Then call into the studio and go live on air, mid-song. Free during the founding beta.";
+  "Hire your hosts. Feed them your news and music. Then call into the studio and go live on air, mid-song. Free to start.";
 
 /**
  * STRUCTURED DATA
