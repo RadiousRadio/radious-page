@@ -4,8 +4,8 @@ export default function TermsPage() {
   return (
     <LegalShell
       title="Terms & Conditions"
-      updated="October 9, 2026"
-      updatedIso="2026-10-09"
+      updated="December 24, 2026"
+      updatedIso="2026-12-24"
       slug="terms"
       description="The terms that govern your use of Radious — the personal AI radio station with hosts you hire, message and call live on air."
     >
@@ -41,14 +41,17 @@ export default function TermsPage() {
           <li>
             The Service is currently in a free founding beta. Access is free, no
             payment method is required, and there is nothing to cancel. We may limit
-            or withdraw beta access at any time.
+            or withdraw beta access at any time. During the beta you may choose a
+            paid plan at no charge. Choosing one does not oblige you to pay. When
+            paid plans begin we will email you, and if you do not subscribe within
+            14 days your account returns to the free plan.
           </li>
           <li>
-            When paid plans begin, they will be billed monthly: Starter (3.99€, up to
-            2 shows per day), Pro (7.99€, up to 20 shows, 1 studio call and 20 on-air
-            messages per day) and Ultra (50€, up to 50 shows, 5 studio calls and 100
-            on-air messages per day, plus founder community access and feature
-            voting). Starter and Pro put up to 2 hosts on air and Ultra up to 3. The
+            When paid plans begin, they will be billed monthly, at prices that
+            include VAT: Starter (3.99€, up to 2 shows per day), Pro (7.99€, up to
+            20 shows, 1 studio call and 20 on-air messages per day) and Ultra (50€,
+            up to 50 shows, 5 studio calls and 100 on-air messages per day, plus
+            founder community access and feature voting). Starter and Pro put up to 2 hosts on air and Ultra up to 3. The
             Banter and Learning host-talk types are part of Pro and Ultra; Facts and
             Philosophy are on every plan. Premium host voices are part of Ultra, with
             a daily allowance of speech. A host with a Premium voice speaks in a
@@ -68,7 +71,8 @@ export default function TermsPage() {
             Daily limits reset every 24 hours. To protect the Service we also apply
             technical usage ceilings that are independent of your plan. Limits and
             prices may change; we will notify you before changes affect a plan you
-            already pay for.
+            already pay for. If we made you a price commitment when you subscribed,
+            it applies to your subscription and takes priority over this section.
           </li>
         </ul>
 
