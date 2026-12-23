@@ -43,10 +43,10 @@ export function Closer() {
           {/* The old line here promised "3 shows and 1 on-air message,
               free" — a cap that is not enforced anywhere in the API, and
               which reads to a stranger as "you get three goes and then it
-              stops". What is true for everyone is that Free costs nothing
-              and asks for no card. */}
+              stops". What is true for everyone is that no plan costs
+              anything during the beta, and none asks for a card. */}
           <p class="mt-4 text-sm text-text-3">
-            Free to start, no card. Founding-beta seats are limited, and picked by hand in the Discord.
+            Free during the beta, no card. Nothing is charged unless you subscribe later.
           </p>
         </Reveal>
       </div>

@@ -66,7 +66,7 @@ export function Hero() {
             >
               <span class="pulse-live size-1.5 rounded-full bg-live" aria-hidden="true" />
               <span class="font-semibold tracking-wide text-text">NOW IN BETA</span>
-              <span aria-hidden="true">·</span> free to start
+              <span aria-hidden="true">·</span> free, no card needed
             </a>
           </Reveal>
           <Reveal delay={0.08}>
@@ -82,27 +82,16 @@ export function Hero() {
             </p>
           </Reveal>
           <Reveal delay={0.22}>
-            {/* An audio product has to be audible before it is buyable —
-                and the control that plays it is the play button on the
-                screenshot below, not a second one up here. This line is
-                what tells a visitor the picture is live. */}
-            <p class="mx-auto mt-5 text-[13px] text-text-3">
-              Press play on the studio below &mdash; 70 seconds of a real show.
-            </p>
-          </Reveal>
-          <Reveal delay={0.28}>
             <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
               <TryFreeLink class="cta px-7 py-3.5 text-base" event="signup-hero" />
               <DiscordLink class="cta-ghost px-6 py-3.5 text-base" event="discord-hero" />
             </div>
-            {/* Say what each button DOES. Two CTAs side by side with no
-                explanation is the fastest way to make a visitor choose
-                neither — and here they genuinely lead to different
-                places, so the ambiguity is real rather than cosmetic. */}
-            <p class="mx-auto mt-4 max-w-[44ch] text-[13px] leading-relaxed text-text-3">
-              Free is music, world news and a talk show, no card needed.
-              For hosts of your own, pick a plan &mdash; or ask for one of
-              the free founding-beta seats in the Discord.
+            {/* The only small print up here, on purpose: the pill already says
+                free and no card, and what the plans and the Discord are has
+                its own section below. This line is what tells a visitor the
+                picture under it is live — its play button is the control. */}
+            <p class="mx-auto mt-5 text-[13px] text-text-3">
+              Press play below &mdash; 70 seconds of a real show.
             </p>
           </Reveal>
         </div>

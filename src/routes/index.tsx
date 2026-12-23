@@ -138,14 +138,16 @@ const appJsonLd = {
     "31 languages",
     "Lock-screen playback with cover art",
   ],
+  // PreOrder on the three plans: they can be chosen today at no charge,
+  // and the price applies once paid plans open. All include VAT.
   offers: [
     {
       "@type": "Offer",
-      name: "Founding beta",
+      name: "Free",
       price: "0",
       priceCurrency: "EUR",
-      availability: "https://schema.org/LimitedAvailability",
-      url: `${SITE}/#beta`,
+      availability: "https://schema.org/InStock",
+      url: `${SITE}/#pricing`,
     },
     {
       "@type": "Offer",
