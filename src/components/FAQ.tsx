@@ -53,12 +53,16 @@ const QA = [
     a: "31 languages, from English to Japanese, Arabic, Estonian and Hindi. Your hosts speak the language you pick and select news in it.",
   },
   {
-    q: "What is the difference between the waitlist and the beta?",
-    a: `The waitlist is open to anyone, anywhere: leave an email and we let you in as fast as we can keep up. The beta is a limited number of seats we pick by hand from the Discord, because those listeners get everything free and a direct line to the person building it, and in return they are asked for real commitment. Join the waitlist if you are curious. Join the Discord if you want a seat.`,
+    q: "Do I have to pay after the beta?",
+    a: "No. Choosing a plan during the beta does not oblige you to pay, and we do not ask for a card. When paid plans open we will email you. Subscribe within 14 days to keep your plan at the founding price you were shown, for as long as you stay subscribed. If you do nothing, your account goes back to the Free plan. Nothing is charged unless you subscribe.",
   },
   {
-    q: "What does the beta actually involve?",
-    a: `We are taking a limited number of listeners. Everything is free for you during the beta, with no card. In return we ask you to listen on about three mornings a week for four weeks, spend twenty minutes on a call near the end, and say what broke in the Discord while it is still annoying you. You keep founder pricing afterwards.`,
+    q: "What is the difference between signing up and joining the founding cohort?",
+    a: `Anyone, anywhere can sign up, choose a plan and pay nothing during the beta, with no card. The plans come with hosts of your own; the Free plan is music, a world-news bulletin and a talk show with a new edition every four hours. If the beta seats on a plan are taken, the app says so. The founding cohort is something else: listeners who help shape Radious from the Discord. They get a direct line to the person building it, and in return they are asked for real commitment. Sign up if you are curious. Join the Discord if you want a say.`,
+  },
+  {
+    q: "What do you ask of the founding cohort?",
+    a: `Listen on about three mornings a week for four weeks, spend twenty minutes on a call near the end, and say what broke in the Discord while it is still annoying you. In return you get a direct line to the person building Radious and a say in what gets built next. It does not change your plan or your price: plans are free for everyone during the beta.`,
   },
   {
     q: "When is the iOS app coming?",
@@ -66,7 +70,7 @@ const QA = [
   },
   {
     q: "How do I cancel?",
-    a: "In the app, anytime. During the beta there is nothing to cancel. Once plans start, your subscription runs to the end of the period, and deleting your account removes your hosts, feeds and history.",
+    a: "During the beta there is nothing to cancel: plans are free, and you can change plan or go back to Free in Settings at any time. Once paid plans open, a subscription can be cancelled in the app anytime and runs to the end of the paid period. Deleting your account removes your hosts, feeds and history.",
   },
 ];
 

@@ -8,9 +8,20 @@
 > the next 48 hours, and short explainers on topics they pick.
 
 Radious is made in Tallinn, Estonia by a solo founder. It runs on the
-web at app.radious.ai; a native iOS app is in development. As of August
-2026 it is in a free founding beta with a limited number of seats, and
-an open waitlist.
+web at app.radious.ai; a native iOS app is in development. Sign-up
+is open to anyone. Radious is in beta: a listener can choose a plan and
+pay nothing, with no card.
+
+## Plans and prices
+
+- Free: 0 EUR. Starter: 3.99 EUR a month. Pro: 7.99 EUR a month. Ultra:
+  50 EUR a month. Prices include VAT.
+- During the beta every plan is free. Choosing one does not oblige the
+  listener to pay. A plan's beta seats can run out; the app says when.
+- When paid plans open, listeners get an email. Whoever subscribes within
+  14 days keeps their plan at this founding price for as long as they
+  stay subscribed. Everyone else goes back to Free. Nothing is charged
+  unless the listener subscribes.
 
 ## What makes it different from other AI audio products
 
@@ -39,7 +50,10 @@ an open waitlist.
 - Music comes from royalty-free third-party catalogues, or the
   listener's own local files. It is not a licensed commercial catalogue
   and does not include chart music.
-- Access is currently gated: new listeners join a waitlist.
+- The Free plan has no hosts of the listener's own: it is music plus a
+  world-news bulletin and a talk show, in English, with a new edition
+  every four hours. Hosts of your own come with Starter, Pro and Ultra;
+  on-air messages and calls with Pro and Ultra.
 
 ## Pages
 
@@ -47,8 +61,8 @@ an open waitlist.
 - [Terms & Conditions](https://radious.ai/terms)
 - [Privacy Policy](https://radious.ai/privacy)
 - [Web app](https://app.radious.ai)
-- [Waitlist](https://app.radious.ai/waitlist): open to anyone, anywhere.
-- [Discord](https://discord.gg/fEwfq32X9h): where founding beta seats are handed out.
+- [Sign up](https://app.radious.ai/sign-up): open to anyone, anywhere; no card.
+- [Discord](https://discord.gg/fEwfq32X9h): where the founding cohort helps shape Radious.
 - [Facebook](https://www.facebook.com/radiousradio)
 
 ## Contact

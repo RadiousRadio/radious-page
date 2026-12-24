@@ -1,8 +1,7 @@
 import { For, Show } from "solid-js";
 import { Check } from "./icons";
 import { Reveal } from "./Reveal";
-import { WAITLIST_URL } from "~/lib/site";
-import { appUrl, APP } from "~/lib/track";
+import { TryFreeLink } from "./Ctas";
 
 /**
  * PRICING DURING A BETA — why this section changed but did not vanish.
@@ -10,9 +9,16 @@ import { appUrl, APP } from "~/lib/track";
  * Deleting the prices would be the wrong call: a visitor who cannot see
  * what a thing will cost assumes the worst, and the trade press and
  * investors both look for it. What was wrong was the ORDER OF THE ASK.
- * The page now recruits into the founding beta first (see Beta.tsx) and
- * shows prices underneath as *what this becomes*, which converts the
- * price table from a checkout into a credibility signal.
+ * The page now recruits into the founding cohort first (see Beta.tsx) and
+ * shows prices underneath, so the first ask is never a price table.
+ *
+ * THE MODEL, and it has to match the app's plan screen word for word where
+ * it matters: any plan costs nothing during the beta and asks for no card;
+ * when paid plans open the listener gets an email and 14 days to subscribe
+ * at the price shown here, or goes back to Free. The price is the "founding
+ * price" and holds "for as long as you stay subscribed": no stronger promise
+ * than that. A plan's beta seats can run out. The app says so on the card;
+ * this page must not promise that every plan is always there to pick.
  *
  * TWO SUBSTANTIVE CHANGES BEYOND FRAMING:
  *
@@ -151,12 +157,13 @@ export function Pricing() {
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <Reveal class="mx-auto max-w-2xl text-center">
           <h2 class="text-4xl sm:text-5xl font-bold tracking-tighter">
-            What it costs later.
+            What it costs.
           </h2>
           <p class="mt-4 text-lg text-text-2 leading-relaxed">
-            Nothing during the founding beta. These are the estimated plans for when
-            we open the doors &mdash; and the founding beta keep whichever one
-            they want at this price, permanently.
+            Free during the beta. Choose any plan and pay nothing now. When
+            paid plans open we will email you: subscribe within 14 days to
+            keep your plan at this founding price for as long as you stay
+            subscribed, or go back to Free.
           </p>
         </Reveal>
 
@@ -198,6 +205,7 @@ export function Pricing() {
                     <span class="text-4xl font-bold tracking-tight">{t.price}</span>
                     <span class="text-text-3 text-sm"> / month</span>
                   </p>
+                  <p class="mt-1.5 text-sm font-semibold text-accent">Free during the beta</p>
                   <ul class="mt-6 space-y-3.5 text-sm text-text-2">
                     <For each={t.features}>
                       {(f) => (
@@ -213,13 +221,13 @@ export function Pricing() {
                       own — the last point was reading like part of the
                       button. Matches the app's plan cards. */}
                   <div class="mt-auto pt-10">
-                    <a
-                      href={appUrl(WAITLIST_URL)}
-                      data-umami-event={`waitlist-pricing-${t.name.toLowerCase()}`}
+                    <TryFreeLink
+                      plan={t.name.toLowerCase()}
+                      event={`signup-pricing-${t.name.toLowerCase()}`}
                       class={`${t.highlight ? "cta" : "cta-ghost"} w-full justify-center px-5 py-3 text-sm`}
                     >
-                      Join the waitlist
-                    </a>
+                      Get started
+                    </TryFreeLink>
                   </div>
                 </div>
               </Reveal>
@@ -254,23 +262,18 @@ export function Pricing() {
               </For>
             </ul>
             <div class="lg:w-52 lg:shrink-0">
-              <a
-                href={appUrl(WAITLIST_URL)}
-                data-umami-event="waitlist-pricing-free"
+              <TryFreeLink
+                event="signup-pricing-free"
                 class="cta-ghost w-full justify-center px-5 py-3 text-sm"
-              >
-                Join the waitlist
-              </a>
+              />
             </div>
           </div>
         </Reveal>
 
-        {/* As small and as quiet as it can be while still being on the
-            page — the cards say a number and VAT makes that number not
-            quite the number, which is the sort of thing that has to be
-            stated even though nobody reads it. */}
+        {/* Small, because it is good news nobody has to act on: the number
+            on the card is the number. */}
         <Reveal class="mx-auto mt-6 text-center">
-          <p class="text-[11px] text-text-3/70">Prices exclude VAT.</p>
+          <p class="text-[11px] text-text-3/70">Prices include VAT.</p>
         </Reveal>
 
         <Reveal class="mx-auto mt-6 max-w-2xl text-center">

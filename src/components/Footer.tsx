@@ -44,7 +44,7 @@ export function Footer() {
             <p class="text-sm font-semibold">Product</p>
             <ul class="mt-4 space-y-2.5 text-sm text-text-2">
               <li><a class="hover:text-text transition-colors" href="/#two-way">How it works</a></li>
-              <li><a class="hover:text-text transition-colors" href="/#beta">Founding beta</a></li>
+              <li><a class="hover:text-text transition-colors" href="/#beta">Founding cohort</a></li>
               <li><a class="hover:text-text transition-colors" href="/#pricing">Pricing</a></li>
               <li><a class="hover:text-text transition-colors" href="/#faq">FAQ</a></li>
               <li><a class="hover:text-text transition-colors" href={appUrl(APP)}>Open the app</a></li>

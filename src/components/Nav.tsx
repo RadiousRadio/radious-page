@@ -1,5 +1,4 @@
-import { DISCORD, WAITLIST_URL } from "~/lib/site";
-import { appUrl, APP } from "~/lib/track";
+import { DiscordLink, TryFreeLink } from "./Ctas";
 
 export function Nav() {
   return (
@@ -25,21 +24,14 @@ export function Nav() {
                 that keeps people: a returning listener signs in from the
                 app, but a curious stranger who is not ready to make an
                 account will still join a room. */}
-            <a
-              href={DISCORD}
-              rel="noopener"
+            <DiscordLink
               class="cta-ghost hidden sm:inline-flex px-3.5 sm:px-4 py-2 text-sm"
-              data-umami-event="discord-nav"
-            >
-              Join Beta
-            </a>
-            <a
-              href={appUrl(WAITLIST_URL)}
+              event="discord-nav"
+            />
+            <TryFreeLink
               class="cta whitespace-nowrap px-3.5 sm:px-4 py-2 text-sm"
-              data-umami-event="waitlist-nav"
-            >
-              Waitlist
-            </a>
+              event="signup-nav"
+            />
           </div>
         </nav>
       </div>
