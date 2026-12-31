@@ -28,8 +28,8 @@ import { createSignal, onCleanup, onMount, Show } from "solid-js";
  *
  * THE CLIP (`public/demo/sample-show.mp3`) is a real edition of the free
  * station, played the way the app plays it: the news jingle, the world-news
- * bulletin read by the station's hosts Kris and Michael (Sarah and Ethan,
- * the Fish "Official" voices named in Hosts.tsx) over the news bed, the
+ * bulletin read by the station's hosts Sarah and Ethan (named after their
+ * Fish "Official" voices, as in Hosts.tsx) over the news bed, the
  * station jingle, then five seconds of a song from the Radious top 50.
  * Mono MP3 at 96 kbps, about 70 seconds, under the ~1.1 MB it may cost
  * next to the hero image.

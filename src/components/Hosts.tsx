@@ -1,22 +1,30 @@
 import { For } from "solid-js";
 import { Reveal } from "./Reveal";
 
+/**
+ * The names and voices a new listener's hosts start with (radious-web,
+ * lib/default-hosts.ts); the personalities are only examples. The first two
+ * also read the free station (radious-cron, services/free-radio/hosts.ts),
+ * and so the clip in the hero, and they are the pair in TwoWay.tsx. Each is
+ * called what its voice is called, so a man's name never sits on a woman's
+ * voice. Keep all of these in step.
+ */
 const HOSTS = [
   {
-    name: "Kris",
+    name: "Sarah",
     voice: "Voice: Sarah · Official",
     style: "witty, a little sarcastic",
     grad: "linear-gradient(135deg, #ff6b35, #ffa875)",
   },
   {
-    name: "Michael",
+    name: "Ethan",
     voice: "Voice: Ethan · Official",
     style: "strictly professional",
     grad: "linear-gradient(135deg, #4a9eff, #7c5cff)",
   },
   {
-    name: "Sam",
-    voice: "Voice: Selene · Fish Audio library",
+    name: "Laura",
+    voice: "Voice: Laura · Official",
     style: "talks like a pirate",
     grad: "linear-gradient(135deg, #7c5cff, #4a9eff)",
   },
