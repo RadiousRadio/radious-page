@@ -38,12 +38,12 @@ export function TwoWay() {
                   <span class="text-live">Answered</span>
                 </div>
                 <div class="max-w-[92%] rounded-2xl rounded-bl-md p-3 text-sm" style="background: var(--accent-soft);">
-                  <span class="font-semibold text-accent">Michael:</span> Hansa
+                  <span class="font-semibold text-accent">Sarah:</span> Hansa
                   Studios, 1977 &mdash; close enough to the Wall to see it from
                   the control room.
                 </div>
                 <div class="max-w-[92%] rounded-2xl rounded-bl-md p-3 text-sm" style="background: var(--accent-2-soft);">
-                  <span class="font-semibold text-accent-2">Kris:</span> And
+                  <span class="font-semibold text-accent-2">Ethan:</span> And
                   Fripp flew in and cut that guitar line in a single afternoon.
                 </div>
               </div>
@@ -62,7 +62,7 @@ export function TwoWay() {
               </div>
               <div class="mt-5 space-y-3 text-sm">
                 <p class="font-mono text-[12px] text-text-3">Calling the studio&hellip;</p>
-                <p class="text-text-2">Michael is on the line. Tap to speak.</p>
+                <p class="text-text-2">Sarah is on the line. Tap to speak.</p>
                 <div class="flex items-center gap-3 rounded-[10px] border border-live/30 bg-live/8 p-3">
                   <span class="pulse-live h-2.5 w-2.5 rounded-full bg-live" aria-hidden="true" />
                   <span class="font-semibold text-live">You are live on air</span>
@@ -89,7 +89,7 @@ export function TwoWay() {
 
         <Reveal class="mt-14 text-center">
           <p class="mx-auto max-w-xl text-lg text-text-2">
-            Your favorite artist will never call you back.
+            Your favourite artist will never call you back.
             <span class="text-text font-medium"> Your hosts pick up mid-song.</span>
           </p>
         </Reveal>
